@@ -90,3 +90,10 @@ ef21bbeb46ae9112557032139801277806848f70d621582fcfa6dac32d9537d4  apk/proton-mai
 
 # APK original de Proton Mail 7.12.1
 0b10d3ba36f69dfdd1eada98389dda9e2c0a1400b2c47baa3f41fd9fe70eec94  apk/proton-mail/original/ProtonMail-7.12.1_19175.apk
+
+# APKs de Pinterest 14.44.0 parcheados
+55e5f02b74168bd8cff5aec1d55f828807c91836e66b83825b615871665d92d7  apk/pinterest/patched/Pinterest_14.44.0_arm64-v8a_hushpinterest-0.0.14_kveld-2.10.1.apk
+d495daf6a781dea611cb8aa83fed3d3b9c369d0b813ce63400518be9776f0659  apk/pinterest/patched/Pinterest_14.44.0_armeabi-v7a_hushpinterest-0.0.14_kveld-2.10.1.apk
+
+# APK original de Pinterest 14.44.0 (APKMirror, universal)
+fc84952636f66fd97e5f76d6d6878024fe2f480eaa446d47cdaafa43df10504f  apk/pinterest/original/com.pinterest_14.44.0-14448030_universal_apkmirror.apk

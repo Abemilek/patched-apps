@@ -19,6 +19,7 @@ Download the builds from **[Releases](https://github.com/Abemilek/patched-apps/r
 | [Gboard Lite](https://github.com/Abemilek/patched-apps/releases/tag/gboard-18.5.1) | 18.5.1.993608717 | arm64-v8a, armeabi-v7a | Kveld 2.10.1 | 8.1 |
 | [Brave](https://github.com/Abemilek/patched-apps/releases/tag/brave-1.98.63) | 1.98.63 | arm64-v8a, armeabi-v7a | Kveld 2.10.1 | 10.0 |
 | [Proton Mail](https://github.com/Abemilek/patched-apps/releases/tag/proton-mail-7.12.1) | 7.12.1 | arm64-v8a, armeabi-v7a | hxreborn 1.83.0 + Kveld 2.10.1 | 29 |
+| [Pinterest](https://github.com/Abemilek/patched-apps/releases/tag/pinterest-14.44.0) | 14.44.0 | arm64-v8a, armeabi-v7a | HushPinterest 0.0.14 + Kveld 2.10.1 | 29 |
 
 ## Installation
 
@@ -45,6 +46,14 @@ Download the builds from **[Releases](https://github.com/Abemilek/patched-apps/r
 - **Gboard Lite:** the offline build has no `INTERNET` permission. To download a language dictionary, install the `setup-online` build from the release, download the language, then install the offline build over it.
 - **Brave:** after installing, open **Settings → General → Brave Origin** and disable Leo AI, VPN, Rewards, News and Wallet. Set **Appearance → Theme → Dark** to enable the AMOLED theme.
 - **Proton Mail:** requires Android 10 or newer (API 29). Built with hxreborn 1.83.0 + Kveld 2.10.1. Separate arm64-v8a and armeabi-v7a APKs; unused native libraries, extra languages (English and Spanish kept), unused screen densities and debug metadata are removed. The free-account limit, upgrade promotions and the "Sent from Proton Mail" signature are patched out; tracking SDKs are blocked and system logs are silenced. Premium features remain server-side. Signed with the same key as the 7.11.12 patched build, so it installs as an update over that build; the official app still requires an uninstall.
+- **Pinterest:** requires Android 10 or newer (API 29). Built from the untouched APKMirror universal APK (SHA-256 `fc84952636f66fd97e5f76d6d6878024fe2f480eaa446d47cdaafa43df10504f`; signer `CN=Carl Rice, O=Pinterest Inc`) with HushPinterest 0.0.14 + Kveld 2.10.1. Separate arm64-v8a and armeabi-v7a APKs; only English and Spanish resources are kept, along with xhdpi/xxhdpi assets, and unused native libraries, debug data and tracking SDKs are removed. Default-on switches include AMOLED black (bottom bar, comments sheet and pin menu), original-quality images, pin/AI/shopping filtering, assistant and comment-clutter hiding, pin/board/long-press downloads, link-tracking removal, ad ID removal, analytics blocking, update-nag removal and a disabled HushPinterest release check. The AMOLED theme only applies when Pinterest's own dark theme is active. There is no dedicated reduce-animations patch for Pinterest; use Android's system-wide **Remove animations** accessibility setting if you want motion gone. `versionCode` is fixed at `2147483647` to block Play Store updates. The official app must be uninstalled first because of the different signing key.
+
+## Pinterest 14.44.0 APK checksums
+
+| Architecture | SHA-256 |
+| --- | --- |
+| arm64-v8a | `55e5f02b74168bd8cff5aec1d55f828807c91836e66b83825b615871665d92d7` |
+| armeabi-v7a | `d495daf6a781dea611cb8aa83fed3d3b9c369d0b813ce63400518be9776f0659` |
 
 ## Proton Mail 7.12.1 APK checksums
 
