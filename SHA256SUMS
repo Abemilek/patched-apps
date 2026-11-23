@@ -11,89 +11,89 @@ c9fc69c18d86eb1a6949a9c8fb76490fa5eb50ecabc2a1fa89f4b86610925503  morphe/kveld-2
 4cbf6321760241f260418919cc8ca5dbbe026e6484c8be78ef0a6ff85252ccc6  morphe/gboard-options-setup.json
 7258e85083698e4d32e07fecbef95bac815bed4171a077d68d70a8014cb46857  morphe/brave-options.json
 
-# APKs de X parcheados (los que se instalan)
+# Patched X APKs (the ones to install)
 4aa67e8fcef7f2f0468dcb7f9a518542ee40769da53d26326f3a6453361c95b0  apk/x/patched/X_12.19.1-release.0_piko-3.10.0_ads.apk
 0f205713d9b435af8b8d9a0a04caa2d5d62416ea7514407cb57598a15e98cde4  apk/x/patched/X_11.0.0_piko-2.0.0_ads.apk
 
-# XAPKs originales de X
+# Original X XAPKs
 9d5a97428fa035504bb1dc94b7e27aa2194f2e1c87d2c555419772b05b4b270d  apk/x/original/X_12.19.1-release.0_arm64-v8a.xapk
 f5be1170b05314de350f6d05353ec21211aff1bf765bc52c00762587f5212fe7  apk/x/original/X_11.0.0-release.0_armeabi-v7a.xapk
 
-# APKs de YouTube parcheados (los que se instalan)
+# Patched YouTube APKs (the ones to install)
 048cd3d183bec80c7f021b6c94cee8c80e3664a3b79018af9bf23ddc88055dda  apk/youtube/patched/YouTube_20.21.37_arm64-v8a_morphe.apk
 b7844e29779649890e1e2462d9c2fb858577d78dd450e2a6cf715843ed29bf15  apk/youtube/patched/YouTube_20.21.37_armeabi-v7a_morphe.apk
 
-# APK universal original de YouTube
+# Original YouTube universal APK
 ddbf39fa2729f3272616ef8e55a613aa17fa7527a25f923f849b2d2c4401002a  apk/youtube/original/YouTube_20.21.37_universal.apk
 
-# APKs de Instagram parcheados (los que se instalan)
+# Patched Instagram APKs (the ones to install)
 4d0e83c6923cb43b0a0472bd96f4648e793cf76fdb0d03995526763b04e2c71f  apk/instagram/patched/Instagram_447.0.0.55.81_arm64-v8a_piko-3.10.0.apk
 c4ac4b4a21a2566d02a1a2529086621d77fe59c9b6cb3205e569d4d25c13ad7e  apk/instagram/patched/Instagram_423.0.0.47.66_armeabi-v7a_piko-3.2.0.apk
 
-# XAPKs originales de Instagram
+# Original Instagram XAPKs
 fe37a10d6e98448f0394d28cea1ded7165b44aec07e9bfc12370082ae854f901  apk/instagram/original/Instagram_447.0.0.55.81_arm64-v8a.xapk
 55ad80758487ea6f340de66b78200da229c2b5eb6d351005df0717f7b6a26ab3  apk/instagram/original/Instagram_423.0.0.47.66_armeabi-v7a.xapk
 
-# APKs de Facebook parcheados (los que se instalan)
+# Patched Facebook APKs (the ones to install)
 23c2018a8a5e34dda7966ac701a6808afe99a3981742ede4fbe3020fe11d1ad3  apk/facebook/patched/Facebook_583.0.0.39.55_arm64-v8a_hushfacebook-0.16.1.apk
 d8411ff30359bd85f5763efcfaf76741e5ea5a67ba7c210b6ce4e34e62728375  apk/facebook/patched/Facebook_583.0.0.39.55_armeabi-v7a_hushfacebook-0.16.1.apk
 
-# XAPKs originales de Facebook
+# Original Facebook XAPKs
 8a49c3718873272b3a4fd7844113713279ea30bed60fc5b47e4a42598bfe44be  apk/facebook/original/Facebook_583.0.0.39.55_arm64-v8a.xapk
 9d5a88d2f3b73a2893c65d903cbab9709340f424f3ab4354d7192f9f926b9678  apk/facebook/original/Facebook_583.0.0.39.55_armeabi-v7a.xapk
 
-# APKs de Facebook Lite 536.0.0.11.107 parcheados (AMOLED, los que se instalan)
+# Patched Facebook Lite 536.0.0.11.107 APKs (AMOLED, the ones to install)
 8516ca650df4e87802ed2e244ffa8ba1b360425ab27afa11148b3e02bfa78009  apk/facebook-lite/patched/FacebookLite_536.0.0.11.107_arm64-v8a_blazeftl-1.6.7_ftl-1.43.7.4_amoled.apk
 fe18a20a2fdfb4ebcff15389df9890cc0fb569d46b5d7086389a5d8ef2a86c9e  apk/facebook-lite/patched/FacebookLite_536.0.0.11.107_armeabi-v7a_blazeftl-1.6.7_ftl-1.43.7.4_amoled.apk
 
-# APKs originales de Facebook Lite 536.0.0.11.107
+# Original Facebook Lite 536.0.0.11.107 APKs
 f93f4fcc5783353e59b1f93a9cc62e75b91174c2897a32820b4df3b55838a284  apk/facebook-lite/original/FacebookLite_536.0.0.11.107_arm64-v8a.apk
 bd879f87fd4227bec31ab59ef2e3191ad87f62dc352ce0e6ba6cba71c038b0b4  apk/facebook-lite/original/FacebookLite_536.0.0.11.107_armeabi-v7a.apk
 
-# APKs de Facebook Lite 536.0.0.11.107 non-AMOLED (los que se instalan)
+# Facebook Lite 536.0.0.11.107 non-AMOLED APKs (the ones to install)
 a892a281f4005e04716abd9984c3adac34380f462dae56eecd3c65c331fba5c0  apk/facebook-lite/patched/non-amoled/FacebookLite_536.0.0.11.107_arm64-v8a_blazeftl-1.6.7_ftl-1.43.7.4.apk
 24486bfaac3dd0fbfeeefa3c6e0bfd452c8c0a6a0df6316aec56c29f233c66f6  apk/facebook-lite/patched/non-amoled/FacebookLite_536.0.0.11.107_armeabi-v7a_blazeftl-1.6.7_ftl-1.43.7.4.apk
 
-# APKs de Gboard Lite parcheados (los que se instalan)
+# Patched Gboard Lite APKs (the ones to install)
 7a72629422b5df8a6c758dbc18b618ae1e6e94e06750ac53fc0e8ce27fe63819  apk/gboard/patched/Gboard_18.5.1.993608717-lite_beta_arm64-v8a_kveld-2.10.1.apk
 cd0887fba51cb2c5290a576bf99beb6cbd1980512faa90d767ac4b4b19f5ca12  apk/gboard/patched/Gboard_18.5.1.993608717-lite_beta_armeabi-v7a_kveld-2.10.1.apk
 
-# APKs originales de Gboard Lite 18.5.1
+# Original Gboard Lite 18.5.1 APKs
 984cad09249dcc2e98682d182071bdb2f1ff3caf9bb7d7be5ee73c2990344c39  apk/gboard/original/Gboard_18.5.1.993608717-lite_beta_arm64-v8a.apk
 e2600a73fae2912bb4147406918adbbb63a66af60ead691bf02dec7362b93a0f  apk/gboard/original/Gboard_18.5.1.993608717-lite_beta_armeabi-v7a.apk
 
-# APKs de configuración de Gboard (con Internet, solo para descargar el idioma)
+# Gboard setup APKs (with Internet, only for downloading the language)
 182c7198d9a591f36a53ca22f82d39e32f07b7a1c93c44c7fdfe37574627ea6a  apk/gboard/setup/Gboard_18.5.1.993608717-lite_beta_arm64-v8a_setup-online.apk
 f4c3bbccdf63f4b82c2538ef78b9bfa58973c5d2ae71caa651ec07f11ecfc15e  apk/gboard/setup/Gboard_18.5.1.993608717-lite_beta_armeabi-v7a_setup-online.apk
 
-# APKs de Brave parcheados (los que se instalan)
+# Patched Brave APKs (the ones to install)
 60e4d42b8bc2da587202246455df88f61d166336a179a51c63201c8cd7498a5b  apk/brave/patched/Brave_1.98.63_arm64-v8a_kveld-2.10.1.apk
 35dacaf81a80e6dcfbff34ec93052094010d1ec7fec83cbf950da7e48a7b8ae2  apk/brave/patched/Brave_1.98.63_armeabi-v7a_kveld-2.10.1.apk
 
-# APKs originales de Brave 1.98.63
+# Original Brave 1.98.63 APKs
 b3fa3a8c576635785093e180139c2cc8acc8442dccdfc653fe368da6cc01c595  apk/brave/original/BraveMonoarm64.apk
 fb08e64403bc2ab657e50a06630083277b16ffb9d24478262020bc004ae1ce9b  apk/brave/original/BraveMonoarm.apk
 
-# Herramientas para el build Android 8
+# Tools for the Android 8 build
 e4393882202c78215cf5bd80cc35d8923628897b03c7aab9997fde68d0f7cc5e  legacy/piko-2.0.0.rvp
 b6af8349600f56ea51d96d49aa4d2f288e28c79cd649349ba70c8b72ce045daf  legacy/revanced-cli-5.0.1-all.jar
 a9cd40df818845456be6d696de6110c89edf4b0a0580cb83438ed6b25a366e67  legacy/APKEditor-1.4.9.jar
 ProtonMail_7.11.12_hxreborn-1.73.0_kveld-2.10.1.apk EC219245A82382B8E9EB7CC7424F2D514B95B4089AE08AD704B0D09D345844ED
 
-# APKs de Reddit parcheados
+# Patched Reddit APKs
 8d46f973921c3c98211dc40bea88dc32c7903be8785c3974f51a34eb49b2566e  apk/reddit/patched/Reddit_2026.24.0_arm64-v8a_morphe-1.47.0.apk
 7dfbe34b2553673209253df55dcd9048d5846f0fffc56209efbc23fab7af9fbe  apk/reddit/patched/Reddit_2026.24.0_armeabi-v7a_morphe-1.47.0.apk
 
-# APKs de Proton Mail 7.12.1 parcheados
+# Patched Proton Mail 7.12.1 APKs
 db9ecd02bad8d9202a438bc7df60539d0420db0f2fc8231848aa973835eb644c  apk/proton-mail/patched/ProtonMail_7.12.1_arm64-v8a_hxreborn-1.83.0_kveld-2.10.1.apk
 ef21bbeb46ae9112557032139801277806848f70d621582fcfa6dac32d9537d4  apk/proton-mail/patched/ProtonMail_7.12.1_armeabi-v7a_hxreborn-1.83.0_kveld-2.10.1.apk
 
-# APK original de Proton Mail 7.12.1
+# Original Proton Mail 7.12.1 APK
 0b10d3ba36f69dfdd1eada98389dda9e2c0a1400b2c47baa3f41fd9fe70eec94  apk/proton-mail/original/ProtonMail-7.12.1_19175.apk
 
-# APKs de Pinterest 14.44.0 parcheados
+# Patched Pinterest 14.44.0 APKs
 55e5f02b74168bd8cff5aec1d55f828807c91836e66b83825b615871665d92d7  apk/pinterest/patched/Pinterest_14.44.0_arm64-v8a_hushpinterest-0.0.14_kveld-2.10.1.apk
 d495daf6a781dea611cb8aa83fed3d3b9c369d0b813ce63400518be9776f0659  apk/pinterest/patched/Pinterest_14.44.0_armeabi-v7a_hushpinterest-0.0.14_kveld-2.10.1.apk
 
-# APK original de Pinterest 14.44.0 (APKMirror, universal)
+# Original Pinterest 14.44.0 APK (universal)
 fc84952636f66fd97e5f76d6d6878024fe2f480eaa446d47cdaafa43df10504f  apk/pinterest/original/com.pinterest_14.44.0-14448030_universal_apkmirror.apk
