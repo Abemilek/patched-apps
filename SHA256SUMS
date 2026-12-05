@@ -97,3 +97,7 @@ c2f7ef775cefcbfa46c7786a33e4a0990f0bf27813f577bd54aaf2dc9ee2f0d0  apk/pinterest/
 
 # Original Pinterest 14.44.0 APK (universal)
 fc84952636f66fd97e5f76d6d6878024fe2f480eaa446d47cdaafa43df10504f  apk/pinterest/original/com.pinterest_14.44.0-14448030_universal_apkmirror.apk
+
+# Patched TikTok 48.0.4 APKs
+949cad1836769e092715c4251eb004cd7451955e25a9574af31a8f21c94df036  apk/tiktok/patched/TikTok_48.0.4_arm64-v8a_hushfeed-0.86.0.apk
+9100d8d97fb20cb7c198c530188877230bb1c75cc2791eace66650ce022edbf5  apk/tiktok/patched/TikTok_48.0.4_armeabi-v7a_hushfeed-0.86.0.apk

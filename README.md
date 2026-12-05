@@ -20,6 +20,7 @@ Download the builds from **[Releases](https://github.com/Abemilek/patched-apps/r
 | [Brave](https://github.com/Abemilek/patched-apps/releases/tag/brave-1.98.63) | 1.98.63 | arm64-v8a, armeabi-v7a | Kveld 2.10.1 | 10.0 |
 | [Proton Mail](https://github.com/Abemilek/patched-apps/releases/tag/proton-mail-7.12.1) | 7.12.1 | arm64-v8a, armeabi-v7a | hxreborn 1.83.0 + Kveld 2.10.1 | 29 |
 | [Pinterest](https://github.com/Abemilek/patched-apps/releases/tag/pinterest-14.44.0) | 14.44.0 | arm64-v8a, armeabi-v7a | HushPinterest 0.0.14 + Kveld 2.10.1 | 29 |
+| [TikTok](https://github.com/Abemilek/patched-apps/releases/tag/tiktok-48.0.4) | 48.0.4 | arm64-v8a, armeabi-v7a | HushFeed 0.86.0 | 6.0 |
 
 ## Installation
 
