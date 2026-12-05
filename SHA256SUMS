@@ -42,18 +42,6 @@ d8411ff30359bd85f5763efcfaf76741e5ea5a67ba7c210b6ce4e34e62728375  apk/facebook/p
 8a49c3718873272b3a4fd7844113713279ea30bed60fc5b47e4a42598bfe44be  apk/facebook/original/Facebook_583.0.0.39.55_arm64-v8a.xapk
 9d5a88d2f3b73a2893c65d903cbab9709340f424f3ab4354d7192f9f926b9678  apk/facebook/original/Facebook_583.0.0.39.55_armeabi-v7a.xapk
 
-# Patched Facebook Lite 536.0.0.11.107 APKs (AMOLED, the ones to install)
-8516ca650df4e87802ed2e244ffa8ba1b360425ab27afa11148b3e02bfa78009  apk/facebook-lite/patched/FacebookLite_536.0.0.11.107_arm64-v8a_blazeftl-1.6.7_ftl-1.43.7.4_amoled.apk
-fe18a20a2fdfb4ebcff15389df9890cc0fb569d46b5d7086389a5d8ef2a86c9e  apk/facebook-lite/patched/FacebookLite_536.0.0.11.107_armeabi-v7a_blazeftl-1.6.7_ftl-1.43.7.4_amoled.apk
-
-# Original Facebook Lite 536.0.0.11.107 APKs
-f93f4fcc5783353e59b1f93a9cc62e75b91174c2897a32820b4df3b55838a284  apk/facebook-lite/original/FacebookLite_536.0.0.11.107_arm64-v8a.apk
-bd879f87fd4227bec31ab59ef2e3191ad87f62dc352ce0e6ba6cba71c038b0b4  apk/facebook-lite/original/FacebookLite_536.0.0.11.107_armeabi-v7a.apk
-
-# Facebook Lite 536.0.0.11.107 non-AMOLED APKs (the ones to install)
-a892a281f4005e04716abd9984c3adac34380f462dae56eecd3c65c331fba5c0  apk/facebook-lite/patched/non-amoled/FacebookLite_536.0.0.11.107_arm64-v8a_blazeftl-1.6.7_ftl-1.43.7.4.apk
-24486bfaac3dd0fbfeeefa3c6e0bfd452c8c0a6a0df6316aec56c29f233c66f6  apk/facebook-lite/patched/non-amoled/FacebookLite_536.0.0.11.107_armeabi-v7a_blazeftl-1.6.7_ftl-1.43.7.4.apk
-
 # Patched Gboard Lite APKs (the ones to install)
 7a72629422b5df8a6c758dbc18b618ae1e6e94e06750ac53fc0e8ce27fe63819  apk/gboard/patched/Gboard_18.5.1.993608717-lite_beta_arm64-v8a_kveld-2.10.1.apk
 cd0887fba51cb2c5290a576bf99beb6cbd1980512faa90d767ac4b4b19f5ca12  apk/gboard/patched/Gboard_18.5.1.993608717-lite_beta_armeabi-v7a_kveld-2.10.1.apk
